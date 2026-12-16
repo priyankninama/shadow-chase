@@ -6,10 +6,18 @@ Collect golden gems in a neon city and dodge ghosts that retrace your steps. Eve
 
 ## How to play
 
-- Guide the mint ghost through golden gems. Each gem earns **10 points**.
+- Collect golden gems within two game seconds of one another to build a **1× to 5× combo**. Gems earn 10, 20, 30, 40, then 50 points each.
 - Watch the countdown. A pink ring marks where the next shadow will appear.
 - Grab a cyan clock to slow the shadows for five seconds while you keep moving at full speed.
-- Avoid the pink ghosts. One touch ends your run. Select **Play Again** to try to beat your best score.
+- Start with **three lives**. A hit costs one life and resets your combo. A dashed ring gives you two game seconds to escape before another hit can count.
+- Collect a **blue shield** to absorb one hit without losing a life or breaking your combo.
+
+## Between runs
+
+- **Skins** — Unlock Solar, Lilac and Lime by collecting 15, 40 and 80 gems across runs.
+- **Arena** — Choose Neon City, Lagoon or Afterglow.
+- **Missions** — Track gems, combos, shield blocks and survival time.
+- **Scores** — See your five highest-scoring finished runs, with survival times and peak combos.
 
 **Tip:** Leave the center clear as the countdown approaches zero. A shadow always starts there, even if you’ve moved to the other side of the arena.
 
@@ -27,7 +35,7 @@ Collect golden gems in a neon city and dodge ghosts that retrace your steps. Eve
 
 Download `index.html` and open it in a modern browser. The game runs offline with no installation, build step, or external assets. Music starts when you begin a run.
 
-Your best score and sound preference are saved in the current browser when local storage is available. Scores do not sync across devices.
+Your best score, top five runs, mission progress, appearance and sound preferences are saved in the current browser when local storage is available. Scores do not sync across devices.
 
 ## Publish with GitHub Pages
 
